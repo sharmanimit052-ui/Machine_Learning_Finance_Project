@@ -1,4 +1,4 @@
-# Machine_Learning_Finance_Project
+# Credit Risk Analysis 
 Developed a machine learning-based credit risk prediction system to assess loan default probability and support
 risk-aware lending decisions.
  Performed data preprocessing, feature engineering, categorical encoding, and Exploratory Data Analysis (EDA) to
